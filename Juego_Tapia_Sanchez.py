@@ -144,7 +144,7 @@ def main():
             mostrar_reglas()
 
         elif opcion == "3":
-            print("\nGracias por jugar. ¡Hasta pronto!")
+            print("\nGracias por jugar.")
             break
 
 
