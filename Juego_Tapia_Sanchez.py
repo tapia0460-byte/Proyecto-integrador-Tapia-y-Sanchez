@@ -1,17 +1,17 @@
 # Juego: Laberinto - Proyecto integrador
 # Integrantes: Tapia Hernandez Jesus Adrian, Maria Jose Sanchez Carrillo
 # Fecha: 29/11/2026
-
+import turtle
 import random
 
 
 def crear_laberinto():
 
     laberinto = [
-        [".", ".", ".", ".", "."],
+        [".", ".", ".", "x", "."],
         ["#", "#", ".", "#", "."],
-        [".", ".", ".", "#", "."],
-        [".", "#", ".", ".", "."],
+        [".", ".", ".", "#", "x"],
+        [".", "#", "x", ".", "."],
         [".", ".", ".", ".", "E"]
     ]
 
@@ -35,6 +35,7 @@ def mostrar_reglas():
     print("# = Pared")
     print(". = Camino")
     print("E = Salida")
+    print("x = Trampa")
 
     print("\nTodavia no hay movimiento del jugador:")
 
@@ -53,7 +54,6 @@ def mostrar_laberinto(matriz, fila_jugador, columna_jugador):
         print()
 
     return True
-
 
 def validar_opcion(opcion):
     if opcion in ["1", "2", "3"]:
@@ -118,7 +118,6 @@ def jugar():
 
     return True
 
-
 def main():
 
     print("\n==============================")
@@ -146,6 +145,9 @@ def main():
         elif opcion == "3":
             print("\nGracias por jugar.")
             break
+
+ventana = turtle.Screen()
+ventana.title("Laberinto")
 
 
 # Ejecutar el programa
