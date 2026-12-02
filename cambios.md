@@ -8,3 +8,5 @@ v2.0 - 29/nov - Nuevo código para el mapa, ahora es predeterminado. Nuevos sím
 v2.0.1 - 30/nov - Nuevos símbolos para trampas, intento de ejecutar laberinto en visual.
 
 v2.5 - 01/dic - Se añadió Turtle al codigo para mostrar el laberinto en una nueva ventana con visuales. Se añadieron las mecanicas para las trampas y los objetos. Se añadio la opción de dificultad y la opcion de reiniciar o salir del juego. Se implementó el movimiento del jugador y un simbolo nuevo de tortuga que representa a este. También se corrigieron algunos errores.
+
+v2.5.1 - 01/dic - Se cambiaron los colores de las casillas a algo más llamativo.
