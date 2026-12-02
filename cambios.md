@@ -11,4 +11,4 @@ v2.5 - 01/dic - Se añadió Turtle al codigo para mostrar el laberinto en una nu
 
 v2.5.1 - 01/dic - Se cambiaron los colores de las casillas a algo más llamativo.
 
-v2.5.2 - 01/dic - Se hicieron cambios al interfaz del juego.
+v2.5.2 - 01/dic - Se hicieron cambios al interfaz del juego tales como un nuevo color de fondo, nuevos bordes alrededor del laberinto, un color diferente para el simbolo del jugador, etc. Con el proposito de dar una experiencia visual mas llamativa.
