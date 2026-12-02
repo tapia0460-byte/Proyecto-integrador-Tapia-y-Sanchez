@@ -491,3 +491,4 @@ if __name__ == "__main__":
     vidas_elegidas = pedir_vidas()
 
     iniciar_juego_visual(vidas_elegidas)
+    
