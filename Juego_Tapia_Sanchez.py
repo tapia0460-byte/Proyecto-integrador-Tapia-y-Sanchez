@@ -195,11 +195,11 @@ def dibujar_laberinto():
     dibujante.clear()
 
     colores = {
-        "#": "gray",
-        ".": "white",
-        "O": "gold",
-        "T": "red",
-        ">": "green"
+        "#": "#3B1750",
+        ".": "#F0F0F0",
+        "O": "#FFCD45",
+        "T": "#FF284C",
+        ">": "#43FF62"
     }
 
     for f in range(len(matriz)):
